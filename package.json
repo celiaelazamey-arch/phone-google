@@ -94,11 +94,11 @@
     "apps-script:sync": "node scripts/apps-script-sync.mjs"
   },
   "dependencies": {
-    "dotenv": "^18.0.9",
+    "dotenv": "^18.0.10",
     "express": "^5.1.0",
     "googleapis": "^188.0.0",
     "helmet": "^8.1.0",
-    "mysql2": "^3.14.1"
+    "mysql2": "^3.26.1"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
